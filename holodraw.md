@@ -6,7 +6,7 @@ This program provides a way for users to draw voxel-by-voxel on x-z planes to ho
 
 As stated in the program:
 
-> Usage: (layer) (clr)<br>
+> Usage: \<layer\> \<clr\><br>
 Layer is a number in the interval [1, 32] specifying which y-coordinate to use<br>
 clr is y/n specifying whether to clear the hologram or not
 
